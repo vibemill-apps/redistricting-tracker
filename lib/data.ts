@@ -50,3 +50,4 @@ ex const sources = [
   { name: 'New York Times', url: 'https://www.nytimes.com/interactive/2026/us/politics/midterms-house-maps-redistricting.html' },
   { name: 'PBS', url: 'https://www.pbs.org/newshour/politics/redistricting-war-accelerates-winner-take-all-politics-straining-american-democracy' },
 ];
+// not sure why
