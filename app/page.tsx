@@ -21,7 +21,7 @@ export default function Home() {
   });
 
   return (
-    <main className="min-h-screen bg-slate-900 text-white p-6">
+    <main className="min-h-screen bg-slate-800 text-white p-6">
       {/* Header */}
       <header className="flex justify-between items-center mb-6">
         <div>
